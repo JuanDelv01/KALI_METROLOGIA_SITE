@@ -12,7 +12,7 @@ export function ModalPortal({ children }: { children: React.ReactNode }) {
     setMounted(true);
     setPortalElement(document.body);
   }, []);
-  
+
   if (!mounted || !portalElement) return null;
 
   return createPortal(children, portalElement);

@@ -14,13 +14,13 @@ export default function ServicesList() {
         const text = search.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
 
         const filteredItems = cat.items.filter((item) =>
-          item.name
+          item.name 
             .toLowerCase()
             .normalize("NFD")
             .replace(/\p{Diacritic}/gu, "")
             .includes(text)
         );
-
+                         
         return { ...cat, items: filteredItems };
       })
       .filter((c) => (activeCategory ? c.id === activeCategory : c.items.length > 0));
@@ -136,4 +136,4 @@ export default function ServicesList() {
       </div>
     </div>
   );
-}
+} 

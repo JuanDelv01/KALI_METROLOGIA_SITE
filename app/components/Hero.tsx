@@ -21,19 +21,19 @@ export function Hero() {
           <ServiceCard
             title="Sistema de Qualidade"
             description="Laboratório operando conforme requisitos da ABNT, garantindo precisão e confiabilidade."
-            icon={<ShieldCheck size={30} className="text-blue-300" />}
+            icon={<ShieldCheck size={40} className="text-blue-300" />}
           />
 
           <ServiceCard
             title="Política de Qualidade"
             description="Compromisso com melhoria contínua, rastreabilidade e excelência nos resultados."
-            icon={<BadgeCheck size={30} className="text-blue-300" />}
+            icon={<BadgeCheck size={40}className="text-blue-300" />}
           />
 
           <ServiceCard
             title="Certificados e Rastreabilidade"
             description="Emissão de certificados completos com dados rastreáveis e padrões reconhecidos."
-            icon={<FileCheck size={30} className="text-blue-300" />}
+            icon={<FileCheck size={40}className="text-blue-300" />}
           />
         </div>
 

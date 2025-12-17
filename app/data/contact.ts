@@ -56,4 +56,19 @@ export const contactInfo = {
   },
 };
 
- 
+//  arquivo .env pra ser criado na raiz do projeto com as seguintes variáveis:
+
+// # --------------------Configurações do SMTP para envio de emails--------------------------
+
+//  SMTP_HOST= preencher com host correto
+
+// SMTP_PORT= preencher com porta correta
+
+// SMTP_USER= preencher com usuário correto
+
+// SMTP_PASS= preencher com senha correta
+
+
+
+// # --------------------Email de envio dos formulários do site--------------------------
+// EMAIL_FROM=contato@kalimetrologia.com.br
